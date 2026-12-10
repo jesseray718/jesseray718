@@ -18,7 +18,7 @@ Evidence scope: the latest local results are operator-reported; publishing this 
 
 I am building OpenRoot: an open-source commons connecting practical technology, local computing, shared evidence, and contribution accounting. The ambition is a worldwide web of locally useful clusters: people building, measuring, repairing, and sharing systems that serve their communities.
 
-[Explore OpenRoot](https://github.com/jesseray718/openroot) · [Project overview](https://jesseray718.github.io/openroot/) · [Contribute](https://github.com/jesseray718/openroot/blob/main/CONTRIBUTING.md)
+[Explore OpenRoot](https://github.com/jesseray718/openroot) · [Project overview](https://jesseray718.github.io/openroot/) · [Verify a session chain](https://screenshot-to-scene-9489.lovable.app) · [Contribute](https://github.com/jesseray718/openroot/blob/main/CONTRIBUTING.md)
 
 ## One connected purpose
 
