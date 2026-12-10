@@ -68,3 +68,15 @@ OpenRoot's documented model is GPL-3.0-only for software and CC BY-SA 4.0 for no
 Earlier profile text remains in Git history; historical claims are not promoted to current verified results.
 
 *Engineering as an act of unconditional integration.*
+
+
+---
+## Currently building: OpenRoot — a verifiable-knowledge commons
+
+An offline-first system where work is sealed into a blake2b-256 hash chain, verified across
+two nodes (desktop + phone) by three independent implementations, with sealed knowledge
+packets that let a phone answer questions with zero internet and zero AI cost.
+Every claim is measured (energy in joules, retrieval scores, test vectors from the live chain)
+and the whole methodology is public: intake protocol, verifiers, benchmark receipts, failures included.
+
+"Hash match proves integrity, not correctness" — so nothing here asks you to trust it. Verify it.
