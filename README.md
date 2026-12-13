@@ -80,3 +80,4 @@ Every claim is measured (energy in joules, retrieval scores, test vectors from t
 and the whole methodology is public: intake protocol, verifiers, benchmark receipts, failures included.
 
 "Hash match proves integrity, not correctness" — so nothing here asks you to trust it. Verify it.
+- 2026-12-13: Offline users manual v1 + QR bootstrap v2 — chain head 195ab97ff74c7aaa, rows=45, verified by 3 independent implementations
